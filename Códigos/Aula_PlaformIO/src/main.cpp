@@ -22,6 +22,7 @@ int tela = 0;
 int telaAnterior = -1;
 
 float s1, s2;
+int carro = 0;
 
 void setup(){
   lcd.init();
